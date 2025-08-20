@@ -1,0 +1,42 @@
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.register-form {
+  display: flex;
+  flex-direction: column;
+}
+.register-form input {
+  margin: 10px 0;
+  border-radius: 20px;
+  padding: 10px;
+  border: 1px solid grey;
+}
+.register-form button {
+  margin: 10px 0;
+  border-radius: 20px;
+  padding: 10px;
+  border: 1px solid grey;
+  background: rgb(69, 24, 108);
+  color: white;
+  font-size: 20px;
+}
+.register-div h2 {
+  text-align: center;
+  font-size: 30px;
+  color: purple;
+}
+.register-div a {
+  text-decoration: none;
+  font-weight: bolder;
+}
+.register-form button:hover {
+  opacity: 0.7;
+}
+.register-div {
+  border: 2px solid rgb(66, 18, 117);
+  padding: 60px;
+  border-radius: 20px;
+}
